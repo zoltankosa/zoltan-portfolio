@@ -8,7 +8,7 @@
   "ps": {
    "name": "Powered Storage",
    "sector": "On demand storage, RV power and work containers, North Carolina",
-   "line": "They had an empty lot and no name for what they were renting out. Investor decks, ad graphics, Craigslist banners and brand identity, built so the market learned the category existed.",
+   "line": "An empty lot in a category nobody locally knew. Brand identity, investor decks, ad graphics and design systems for three sub-brands.",
    "items": [
     {
      "label": "PS1",
@@ -113,56 +113,119 @@
   "emergingproperty": {
    "name": "Emerging Property",
    "sector": "Property investment, United Kingdom",
-   "line": "UK yield-driven property investment specialist. Investor-report and brochure design plus architectural CGI renders for student and residential developments: Tudor Studios (Leicester), Jubilee Court (Preston), Park Lane.",
+   "line": "UK yield-driven property investment specialist. Investor reports and exhibition print, a property infographic, and the email campaign that carried each launch.",
    "items": [
+    {
+     "label": "EP3",
+     "type": "cover",
+     "role": "Cover",
+     "src": null,
+     "source_note": "EP Designs old/00 ExCel Exhibitions/00 ExCel Flyer 2016/flyer/EP-flyer-a4-297mmx210mm-trifold.pdf · trifold flyer, outer spread"
+    },
+    {
+     "label": "EP4",
+     "type": "shot",
+     "role": "Image",
+     "src": null,
+     "source_note": "EP Designs old/00 ExCel Exhibitions/00 ExCel Screens 2016/•Review/Round 1/SSG_BOX_FOUND_WEST.pdf · page 29, The Box investor report cover"
+    },
     {
      "label": "EP2",
-     "type": "cover",
-     "role": "Cover",
-     "src": "img/ep-1.jpg",
-     "source_note": "EP Designs old/00 ExCel Exhibitions/00 ExCel Flyer 2016/flyer/EP-flyer-a4-297mmx210mm-trifold.pdf · exhibition brochure, interior spread"
-    }
-   ]
-  },
-  "fintech": {
-   "name": "Fintech, anonymised",
-   "sector": "Digital payments platform",
-   "line": "Art direction for a suite of 12 illustrations used as brand differentiators and visual support for the messaging. Drawn by illustrators Nina Aubersek and Mikhail Voitik under Zoltán's direction.",
-   "items": [
-    {
-     "label": "FIN1",
-     "type": "cover",
-     "role": "Cover",
-     "src": "img/fin-0.jpg",
-     "source_note": "Behance: Creative Direction / Illustration for Fintech · Cover: art direction brief and Safe Multichannel Payment Processing"
-    },
-    {
-     "label": "FIN2",
      "type": "shot",
      "role": "Image",
-     "src": "img/fin-1.jpg",
-     "source_note": "Behance: Creative Direction / Illustration for Fintech · Bank Integration with Payment Platform"
+     "src": null,
+     "source_note": "EP Designs old/00 ExCel Exhibitions/00 ExCel Flyer 2016/flyer/EP-flyer-a4-297mmx210mm-trifold.pdf · trifold flyer, inner spread"
     },
     {
-     "label": "FIN3",
+     "label": "EP5",
      "type": "shot",
      "role": "Image",
-     "src": "img/fin-2.jpg",
-     "source_note": "Behance: Creative Direction / Illustration for Fintech · Easy Global Digital Payments"
+     "src": null,
+     "source_note": "EP Designs old/00 ExCel Exhibitions/00 ExCel Screens 2016/•Review/Round 1/SSG_BOX_FOUND_WEST.pdf · page 5, performance analysis spread"
     },
     {
-     "label": "FIN4",
+     "label": "EP6",
      "type": "shot",
      "role": "Image",
-     "src": "img/fin-3.jpg",
-     "source_note": "Behance: Creative Direction / Illustration for Fintech · Seamless Mobile Payment"
+     "src": null,
+     "source_note": "EP Designs old/00 ExCel Exhibitions/00 ExCel Screens 2016/•Review/Round 1/SSG_BOX_FOUND_WEST.pdf · page 9, top 20 countries attracting students"
     },
     {
-     "label": "FIN5",
+     "label": "EP7",
      "type": "shot",
      "role": "Image",
-     "src": "img/fin-4.jpg",
-     "source_note": "Behance: Creative Direction / Illustration for Fintech · Underwriting and Background Check"
+     "src": null,
+     "source_note": "EP Designs old/00 ExCel Exhibitions/00 ExCel Screens 2016/•Review/Round 1/SSG_BOX_FOUND_WEST.pdf · page 45, ease of purchase, four stages"
+    },
+    {
+     "label": "EP8",
+     "type": "shot",
+     "role": "Image",
+     "src": null,
+     "source_note": "EP Designs old/00 ExCel Exhibitions/00 ExCel Screens 2016/•Review/Round 1/SSG_BOX_FOUND_WEST.pdf · page 61, comparison with other properties"
+    },
+    {
+     "label": "EP10",
+     "type": "shot",
+     "role": "Image",
+     "src": null,
+     "source_note": "EP Designs old/00 Infographics/Infographic/westbeach/ why-westbeach-infographic_V.2.0.psd · Why Westbeach infographic"
+    },
+    {
+     "label": "EP11",
+     "type": "shot",
+     "role": "Image",
+     "src": null,
+     "source_note": "EP Designs old/00 Emailers/_Old Emailers/EP-2015-Year-in-review/EP Year in review 2015 v3/Emerging Property _ 2015 Review _ V3.psd"
+    },
+    {
+     "label": "EP12",
+     "type": "shot",
+     "role": "Image",
+     "src": null,
+     "source_note": "EP Designs old/00 Emailers/_Old Emailers/excel exhibition emailers/Meet our consultants-excel/Meet our Consultants-excel.psd"
+    },
+    {
+     "label": "EP13",
+     "type": "shot",
+     "role": "Image",
+     "src": null,
+     "source_note": "EP Designs old/00 Emailers/_Old Emailers/Tudor emailers/Tudor Phase 4 Extended Intro/Tudor - Phase 4 - Extended Intro.psd"
+    },
+    {
+     "label": "EP14",
+     "type": "shot",
+     "role": "Image",
+     "src": null,
+     "source_note": "EP Designs old/00 Emailers/_Old Emailers/Bradford Scholar's Court Emailers/Scholars Court Location/Scholar's Court _ Location.psd"
+    },
+    {
+     "label": "EP15",
+     "type": "shot",
+     "role": "Image",
+     "src": null,
+     "source_note": "EP Designs old/00 Emailers/_Old Emailers/immediate-income-properties/Email-immediate-income-properties.psd"
+    },
+    {
+     "label": "EP16",
+     "type": "shot",
+     "role": "Image",
+     "src": null,
+     "source_note": "EP Designs old/00 Emailers/_Old Emailers/London-vs-Regions/London-vs-Regions.psd"
+    },
+    {
+     "label": "EP17",
+     "type": "shot",
+     "role": "Image",
+     "src": null,
+     "source_note": "EP Designs old/00 Emailers/_Old Emailers/Fastest Growing UK Hospitality Sector/Fastest Growing UK Hospitality Sector.psd"
+    },
+    {
+     "label": "EP18",
+     "type": "shot",
+     "role": "Image",
+     "src": null,
+     "source_note": "EP Designs old/00 Emailers/•PSD Templates/EM_XLBanner.psd"
     }
    ]
   },
@@ -246,7 +309,7 @@
   "leeyuen": {
    "name": "Lee Yuen",
    "sector": "Signage and lighting, Hong Kong",
-   "line": "Brand identity and the website. The site shows luxury storefront work; client names unverified.",
+   "line": "Brand identity and the website, showing their luxury storefront signage and lighting work.",
    "items": [
     {
      "label": "LY1",
@@ -358,7 +421,7 @@
   "crystalcore": {
    "name": "Crystalcore broker sites",
    "sector": "Land broker platform, Texas",
-   "line": "The plug and play broker system. Groups four folders: Crystalcore Templates, Land Broker Websites, Vaughn Roth, Signature Ranches, Blue Mountain Ranches.",
+   "line": "A plug and play website system for land brokers, with sites for Vaughn Roth, Signature Ranches and Blue Mountain Ranches. More than 200 broker sites run on it on monthly fees.",
    "items": [
     {
      "label": "CC1",
@@ -442,7 +505,7 @@
   "hilary": {
    "name": "Hilary Brooks Design",
    "sector": "Interior design studio, luxury residential",
-   "line": "Website. Not in CR 3.0 copy yet, picked on the strength of the work.",
+   "line": "Website for a luxury residential interior design studio.",
    "items": [
     {
      "label": "HB1",
@@ -484,7 +547,7 @@
   "caplid": {
    "name": "Caplid",
    "sector": "Plastic free wet wipe packaging",
-   "line": "Website and launch visuals. Mentioned in CR 3.0 positioning, no approved copy yet.",
+   "line": "Website and launch visuals for plastic free wet wipe packaging.",
    "items": [
     {
      "label": "CAP1",
@@ -603,7 +666,7 @@
   "silvatech": {
    "name": "Silvatech",
    "sector": "Forest vegetation management",
-   "line": "Website for a forestry and reforestation services firm. Captured from the live site in 2019.",
+   "line": "Website for a forestry and reforestation services firm.",
    "items": [
     {
      "label": "SIL1",

@@ -1,5 +1,15 @@
 # State
 
+**Copy pass, live (2026-11-29):** one public name "Zoltán Kosa", "Hungary" not Budapest, no
+dash punctuation in reader copy. Fintech case removed (manifest entry and `raw/fintech/`).
+Internal notes cut from /work/ and card lines. Home: new hero line, three offers with
+prices (Starter $2,500 to $6,000, Monthly $2,000 to $4,000, Full launch $15,000 to $40,000),
+team line, pointer to clarityrepublic.com. Powered Storage page rewritten as situation,
+decision, outcome; occupancy figures held back pending client permission. Emerging Property
+shipped as a main case (16 images, on the home featured list); the "is the client current"
+question is closed by Zoltán treating it as a main case. Lightbox tall-image fix shipped
+with it, still not checked by eye in a browser.
+
 **Pushed and deployed live (2026-09-23):** portfolio.clarityrepublic.com is up on the
 current build. This push carried the 2026-09-17 image resolution pass and gallery/lightbox
 refinements (had sat uncommitted in the working tree), plus two new changes: name corrected
@@ -159,6 +169,41 @@ Dropbox print-brochure PDF), Fintech FIN1-5 (Behance illustration crops), Lee Yu
 (no export ever existed), Powered Storage PS8/PS10/PS12 (PS10/PS12 are live-site screenshots,
 could be re-captured at higher DPI in a follow-up browser session; PS8 is a deck slide).
 
+**Emerging Property gallery built out (2026-09-29):** Behance has no Emerging Property
+project (its "Landing pages for property investment company" is Income Property, already its
+own client), so everything came from Dropbox `EP Designs old/` — almost entirely online-only
+InDesign/PSD source. InDesign files will not render on this machine (no QuickLook generator,
+`qlmanage` hangs), so candidates came from PSD via `sips` and PDF via `pdftoppm`. 46
+candidates were put to Zoltán in a keep/drop picker
+(https://claude.ai/artifact/WZbJ5WpYR7W5pJVG3Cvsf4, decisions saved in its own store).
+
+He kept 17, dropped 29 — every architectural CGI dropped, so the section is now documents and
+campaigns, not buildings. One keep (the ExCel exhibition stand) was pulled afterwards: both
+source PSDs render with a black missing-link rectangle where a linked image should be. EP is
+now **16 images**: 2 ExCel trifold flyer spreads, 5 investor report spreads from the 97-page
+`SSG_BOX_FOUND_WEST.pdf` (the strongest material in the folder), the Why Westbeach
+infographic, and 8 email campaign designs. Cover is EP3, the flyer outer spread, chosen
+because the card's 16/9 crop cuts the document spreads and that one still reads at card size.
+The 8 emailers and the infographic are tall (ratio > 1.8) so the lightbox scrolls them at
+natural width rather than squeezing. Emailers are native 800px wide, which is their real
+design size, not a render limit.
+
+Checked: build clean, 16 images in the EP gallery data, no horizontal overflow at 380px, cover
+verified in the browser at desktop width.
+
+**Also exported to Dropbox (2026-09-29, on request):** a new folder
+`_Portfolio Zoltan/Emerging Property/` holding the same 16 as presentation-ready JPGs, grouped
+by the portfolio folder's own disciplines (04 Brochures/Print, 06 Infographics, 07 Email) with
+a `_README.txt` saying where they came from. Nothing in `EP Designs old/` was touched; this is
+a new folder only.
+
+**Closed 2026-11-29:** Emerging Property goes live as a main case.
+
+**Lightbox tall-image fix (2026-09-29):** `src/components/Lightbox.astro`'s `.lb-slide.tall img`
+was `width: 100%`, stretching tall images (emailers, infographics) past their real pixel width
+to fill the lightbox. Changed to `width: auto; max-width: 100%` — renders at native width,
+capped so it never exceeds the container. Not yet checked in browser after the change.
+
 **Next action (Zoltán):** review the redesign + gallery/lightbox (`npm run dev`) at phone
 and desktop width, and say which of the 17 gallery clients get a full case study page next
 — the new case-study template (and `<Gallery>`) should carry over to whichever client is
@@ -167,5 +212,5 @@ next.
 **After that:** build the next case study page(s) to the new template, then roll out beyond
 the pilot category.
 
-**Open, decide when it comes up:** site name and domain; whether the services block shows prices; which clients get a full case study
+**Open, decide when it comes up:** site name and domain;  which clients get a full case study
 page and which stay gallery-only.

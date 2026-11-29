@@ -14,12 +14,12 @@ const [mainLabel] = labels;
 const mainImg = mainLabel ? getRawImage(slug, mainLabel) : undefined;
 
 const lightboxImages = await Promise.all(
-  labels.map(async (label) => {
+  labels.map(async (label, i) => {
     const raw = getRawImage(slug, label);
     if (!raw) return null;
     const full = await getImage({ src: raw, width: Math.min(2400, raw.width) });
     const tall = raw.height / raw.width > 1.8;
-    return { src: full.src, alt: `${alt} — ${label}`, tall };
+    return { src: full.src, alt: `${alt}, image ${i + 1}`, tall };
   })
 );
 const galleryData = JSON.stringify(lightboxImages.filter(Boolean));

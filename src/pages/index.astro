@@ -6,17 +6,17 @@ import { getClients } from "../lib/manifest";
 import headshot from "../../raw/about/headshot.jpg";
 
 const clients = getClients();
-const featured = ["ps", "schropp", "leeyuen", "haso"]
+const featured = ["ps", "emergingproperty", "schropp", "leeyuen", "haso"]
   .map((slug) => clients.find((c) => c.slug === slug))
   .filter(Boolean) as typeof clients;
 ---
-<Base title="Zoltan Kosa-Szantho — Brand, web and product design">
+<Base title="Zoltán Kosa | Senior designer, brand, web and pitch decks">
   <section class="hero section wrap">
-    <h1 class="display">Twenty five years making a business easy to understand.</h1>
-    <p class="eyebrow tagline">Brand, web and UX &middot; Budapest, working across the US and Europe</p>
+    <h1 class="display">A senior designer for companies without one.</h1>
+    <p class="eyebrow tagline">Brand, web and UX &middot; Hungary, working across the US and Europe</p>
     <p class="prose lead">
-      Identity, websites and the product decisions around them. Trained at SVA and SUNY
-      Purchase in New York, working in English and Hungarian.
+      Websites, brands and pitch decks that make what you sell easy to understand and easy
+      to buy. Trained at SVA and SUNY Purchase in New York, working in English and Hungarian.
     </p>
     <div class="cta-row">
       <a class="btn" href="/work/">See the work</a>
@@ -37,45 +37,44 @@ const featured = ["ps", "schropp", "leeyuen", "haso"]
   </section>
 
   <section id="services" class="section wrap services">
-    <p class="label">How this usually goes</p>
-    <h2>Three ways in, in the order the work happens.</h2>
+    <p class="label">Services</p>
+    <h2>Three ways to work together.</h2>
     <ol class="list">
       <li>
         <span class="num">01</span>
         <div>
-          <h3>Positioning</h3>
-          <p>Interviews, market research, a look at your customers. What comes out is one
-          document: what you're worth, who it's for, how to say it, and the words to use
-          everywhere after. Around two weeks.</p>
+          <h3>Starter project</h3>
+          <p>One piece that's due now: a website refresh, a pitch deck, a landing page.
+          $2,500 to $6,000, fixed price. If you don't like the direction after the first
+          round, you can stop and pay half.</p>
         </div>
       </li>
       <li>
         <span class="num">02</span>
         <div>
-          <h3>Design and build</h3>
-          <p>Website, brand, deck, ads. Whatever the positioning points to, built. No package,
-          because no two of these look the same. Projects generally start around $15,000, fixed
-          quote after the call.</p>
+          <h3>Monthly partnership</h3>
+          <p>$2,000 to $4,000 a month for 20 to 40 hours. Month to month, 30 days' notice,
+          no lock-in.</p>
         </div>
       </li>
       <li>
         <span class="num">03</span>
         <div>
-          <h3>Ongoing</h3>
-          <p>Someone accountable for it as the business changes. New offers, new markets, the
-          site and the message keep pace instead of falling a year behind. $1,750 a month, a
-          12 month term.</p>
+          <h3>Full launch</h3>
+          <p>Brand, website and launch materials. $15,000 to $40,000, fixed quote after the
+          call.</p>
         </div>
       </li>
     </ol>
-    <p class="note">Going straight to design gets you better looking material. Not
-    necessarily better customers or better deals, so the order matters.</p>
+    <p class="note">You own the work once it's paid for.</p>
+    <p class="note">It starts with a call. One hour: you explain what you sell, I ask
+    questions, and you get a fixed quote after. If I'm not the right fit, I'll tell you.</p>
   </section>
 
   <section id="about" class="section wrap about">
     <p class="label">About</p>
     <div class="split">
-      <Image class="portrait" src={headshot} alt="Zoltan Kosa-Szantho" width={480} height={600} loading="lazy" />
+      <Image class="portrait" src={headshot} alt="Zoltán Kosa" width={480} height={600} loading="lazy" />
       <div class="copy">
         <h2>A specialist will beat me at his one part. That's fine.</h2>
         <p class="prose">
@@ -84,6 +83,7 @@ const featured = ["ps", "schropp", "leeyuen", "haso"]
           conversation, not after it's built. Most of what I do starts with questions, not
           opinions.
         </p>
+        <p class="prose">More projects at <a href="https://clarityrepublic.com">clarityrepublic.com</a>.</p>
         <a class="btn" href="mailto:zoltan@clarityrepublic.com">Let's talk</a>
       </div>
       <div class="facts">
@@ -93,12 +93,12 @@ const featured = ["ps", "schropp", "leeyuen", "haso"]
         </div>
         <div class="fact">
           <p class="label">Approach</p>
-          <p>No layers. The build runs through long-term collaborators; the decisions stay
-          mine, and how you run your company stays yours.</p>
+          <p>I lead every project. On bigger builds, I bring in designers and developers I've
+          worked with for years. You deal with me throughout.</p>
         </div>
         <div class="fact">
           <p class="label">Location</p>
-          <p>Budapest, working across the US and Europe.</p>
+          <p>Hungary, working across the US and Europe.</p>
         </div>
       </div>
     </div>
