@@ -1,5 +1,8 @@
 # State
 
+**2026-12-04, Zoltán: this site is replaced.** Every page now forwards to clarityrepublic.com/portfolio/ (the Powered Storage
+case to /maat-holdings/), commit 6b45743, deployed. The Astro source stays in git history (575526e is the last full site).
+
 **Copy pass, live (2026-11-29):** one public name "Zoltán Kosa", "Hungary" not Budapest, no
 dash punctuation in reader copy. Fintech case removed (manifest entry and `raw/fintech/`).
 Internal notes cut from /work/ and card lines. Home: new hero line, three offers with
